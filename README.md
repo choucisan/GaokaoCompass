@@ -1,3 +1,8 @@
+> [!WARNING]
+> **Data Disclaimer** — The data in GaokaoCompass are primarily compiled from publicly available datasets and third-party educational sources rather than directly collected from official provincial education examination authorities, and **have not undergone record-by-record manual verification**. Records may contain inaccuracies, omissions, duplicates, or formatting inconsistencies.
+>
+> This dataset is provided for **reference, exploratory analysis, and educational purposes only**. For admission decisions, enrollment planning, or rigorous academic research, please independently verify all figures against official provincial examination authorities. Community corrections and feedback are welcome.
+
 <p align="center">
   <a href="#english"><img src="https://img.shields.io/badge/Language-English-blue?style=flat-square" alt="English"></a>
   <a href="#中文"><img src="https://img.shields.io/badge/Language-中文-red?style=flat-square" alt="中文"></a>
@@ -290,6 +295,11 @@ Raw data is sourced from provincial education examination authorities and the Na
 ---
 
 # 中文
+
+> [!WARNING]
+> **数据免责声明** — GaokaoCompass 的数据主要整理自公开数据集及第三方教育机构统计资料，并非直接全面采集自各省教育考试院官方渠道，且**未经过逐条人工核验**。数据可能存在误差、缺失、重复或格式不一致等问题。
+>
+> 本数据集仅用于**参考、探索性分析及学习交流**。涉及志愿填报决策、招生规划或严谨学术研究等关键场景，请务必以各省教育考试院官方发布数据为准。欢迎社区反馈和纠错。
 
 # 高考录取数据平台 · GaokaoCompass
 
